@@ -16,9 +16,8 @@ export class DashboardComponent implements OnInit {
 
   ngOnInit(): void {
 
-    this.http.get('http://localhost:8080/dashboard')
+    this.http.get('https://taskmanagerbackend-production-87e9.up.railway.app/dashboard')
       .subscribe(res => {
-
         this.stats = res;
       });
   }
