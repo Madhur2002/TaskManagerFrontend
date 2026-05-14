@@ -57,10 +57,10 @@ export class TasksComponent implements OnInit {
   }
 
   loadUsers() {
-    this.http.get('http://localhost:8080/users').subscribe((res: any) => {
-      this.users = res;
-    });
-  }
+      this.http.get('https://taskmanagerbackend-production-87e9.up.railway.app/users').subscribe((res: any) => {
+        this.users = res;
+      });
+    }
 
   createTask() {
     if (!this.taskData.project.id || !this.taskData.assignedTo.id) {
