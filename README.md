@@ -1,59 +1,61 @@
-# TaskmanagerFrontend
+# 🚀 Task Manager - Full Stack Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.3.
+A robust Task Management System built with a modern tech stack, featuring user authentication, project organization, and real-time task tracking.
 
-## Development server
+## 🌐 Live Demo
+**Frontend:** [Insert your Railway Frontend URL here]  
+**Backend API:** [Insert your Railway Backend URL here]
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🛠 Tech Stack
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Frontend
+* **Framework:** Angular 18+
+* **Styling:** Bootstrap 5
+* **State Management:** LocalStorage & JWT
+* **Deployment:** Docker & Railway
 
-## Code scaffolding
+### Backend
+* **Framework:** Spring Boot 3.3.5
+* **Security:** Spring Security & JWT (JSON Web Token)
+* **Database:** MySQL
+* **Build Tool:** Maven
+* **Deployment:** Railway
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## 📂 Project Structure & Repositories
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+This project is architected as a decoupled system:
+1. **Frontend Repo:** [Link to this GitHub Repo]
+2. **Backend Repo:** [Link to your Backend GitHub Repo]
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## ✨ Key Features
+* **Authentication:** Secure Login/Signup with role-based access (ADMIN/MEMBER).
+* **Project Management:** Create and organize tasks under specific projects.
+* **Task Assignment:** Admins can assign tasks to specific team members.
+* **Status Tracking:** Update tasks to 'TODO', 'IN_PROGRESS', or 'DONE'.
+* **Visual Indicators:** Overdue tasks are automatically highlighted based on due dates.
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## ⚙️ Local Setup Instructions
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Prerequisites
+* Node.js & Angular CLI
+* Java 17+ & Maven
+* MySQL Server
 
-## Running unit tests
+### Running Backend
+1. Navigate to the backend folder.
+2. Update `application.properties` with your MySQL credentials.
+3. Run `mvn spring-boot:run`.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Running Frontend
+1. Navigate to the frontend folder.
+2. Run `npm install`.
+3. Update the `baseUrl` in services to `http://localhost:8080`.
+4. Run `ng serve`.
