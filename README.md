@@ -3,8 +3,7 @@
 A robust Task Management System built with a modern tech stack, featuring user authentication, project organization, and real-time task tracking.
 
 ## 🌐 Live Demo
-**Frontend:** [Insert your Railway Frontend URL here]  
-**Backend API:** [Insert your Railway Backend URL here]
+https://taskmanagerfrontend-production-843c.up.railway.app/
 
 ---
 
@@ -28,8 +27,8 @@ A robust Task Management System built with a modern tech stack, featuring user a
 ## 📂 Project Structure & Repositories
 
 This project is architected as a decoupled system:
-1. **Frontend Repo:** [Link to this GitHub Repo]
-2. **Backend Repo:** [Link to your Backend GitHub Repo]
+1. **Frontend Repo:** https://github.com/Madhur2002/TaskManagerFrontend
+2. **Backend Repo:** https://github.com/Madhur2002/TaskManagerBackend
 
 ---
 
