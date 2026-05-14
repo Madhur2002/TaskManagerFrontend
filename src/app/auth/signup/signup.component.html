@@ -1,0 +1,41 @@
+<div class="container mt-5" style="max-width: 400px;">
+  <div class="card p-4 shadow">
+    <h2 class="mb-4 text-center">Signup</h2>
+
+    <input
+      type="text"
+      class="form-control mb-3"
+      placeholder="Name"
+      [(ngModel)]="signupData.name">
+
+    <input
+      type="email"
+      class="form-control mb-3"
+      placeholder="Email"
+      [(ngModel)]="signupData.email">
+
+    <input
+      type="password"
+      class="form-control mb-3"
+      placeholder="Password"
+      [(ngModel)]="signupData.password">
+
+    <select
+      class="form-control mb-3"
+      [(ngModel)]="signupData.role">
+      <option value="ADMIN">ADMIN</option>
+      <option value="MEMBER">MEMBER</option>
+    </select>
+
+    <button
+      class="btn btn-success w-100"
+      (click)="signup()">
+      Signup
+    </button>
+
+    <div class="text-center mt-3">
+      <p class="mb-0">Already signed in? <a routerLink="/login" class="text-primary text-decoration-none fw-bold">Login here</a></p>
+    </div>
+
+  </div>
+</div>

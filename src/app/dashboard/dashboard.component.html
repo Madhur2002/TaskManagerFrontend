@@ -1,0 +1,40 @@
+<div class="container mt-5">
+  <h2 class="mb-4">Dashboard</h2>
+
+  <div class="row">
+    <div class="col-md-2 mb-3">
+      <div class="card p-3 shadow">
+        <h5>Total</h5>
+        <h2>{{stats?.TOTAL || 0}}</h2>
+      </div>
+    </div>
+
+    <div class="col-md-2 mb-3">
+      <div class="card p-3 shadow text-success">
+        <h5>Completed</h5>
+        <h2>{{stats?.DONE || 0}}</h2>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card p-3 shadow text-warning">
+        <h5>In Progress</h5>
+        <h2>{{stats?.IN_PROGRESS || 0}}</h2>
+      </div>
+    </div>
+
+    <div class="col-md-2 mb-3">
+      <div class="card p-3 shadow text-primary">
+        <h5>To Do</h5>
+        <h2>{{stats?.TODO || 0}}</h2>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card p-3 shadow text-danger border-danger">
+        <h5>Overdue</h5>
+        <h2>{{stats?.OVERDUE || 0}}</h2>
+      </div>
+    </div>
+  </div>
+</div>

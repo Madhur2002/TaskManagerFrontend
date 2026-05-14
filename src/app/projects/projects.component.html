@@ -1,0 +1,16 @@
+<div class="container mt-5">
+
+  <h2>Projects</h2>
+
+  <div class="card p-4 shadow mb-4" *ngIf="isAdmin">
+    <input type="text" class="form-control mb-3" placeholder="Project Name" [(ngModel)]="projectData.name">
+    <textarea class="form-control mb-3" placeholder="Description" [(ngModel)]="projectData.description"></textarea>
+    <button class="btn btn-primary" (click)="createProject()">Create Project</button>
+  </div>
+
+  <div class="card p-3 shadow mb-3" *ngFor="let p of projects">
+    <h4>{{p.name}}</h4>
+    <p>{{p.description}}</p>
+  </div>
+
+</div>
